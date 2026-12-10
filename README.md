@@ -10,8 +10,8 @@
 6.	Текстовые символы навигации заменены на векторные иконки.
 Дополнительно проверены переходы интерактивного прототипа, адаптация мобильной и компьютерной версий, а также выравнивание элементов интерфейса.
 
-Ссылка на Figma-проект: https://www.figma.com/design/YmlP1S5a6LpIIS1W22670k/MedChallenge-%E2%80%94-UI-UX-Design?node-id=0-1&t=kK2r3FHRtvQ0Pr5N-1
+Ссылка на Figma-проект: https://www.figma.com/design/YmlP1S5a6LpIIS1W22670k/MedChallenge-%E2%80%94-UI-UX-Design?node-id=0-1&t=cYhu97XYndC8FlHn-1
 
-Ссылка на интерактивный прототип: https://www.figma.com/proto/YmlP1S5a6LpIIS1W22670k/MedChallenge-%E2%80%94-UI-UX-Design?node-id=75-248&p=f&t=kK2r3FHRtvQ0Pr5N-0&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=75%3A248&show-proto-sidebar=1
+Ссылка на интерактивный прототип: https://www.figma.com/proto/YmlP1S5a6LpIIS1W22670k/MedChallenge-%E2%80%94-UI-UX-Design?node-id=75-248&p=f&t=cYhu97XYndC8FlHn-0&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=75%3A248&show-proto-sidebar=1
 
 Буду благодарна, когда вы проверите проект и сообщите, все ли замечания устранены или требуются дополнительные доработки.
